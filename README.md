@@ -1,0 +1,2 @@
+# hashlist
+Firewall hash blocklist
